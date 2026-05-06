@@ -1,9 +1,51 @@
-#!/usr/bin/env python
-# coding: utf-8
+# LAB ASSIGMENT :- 01
+def find_max_value(numbers):
+    if not numbers:
+        return None
 
-# In[5]:
+    max_value = numbers[0]
+
+    for num in numbers[1:]:
+        if num > max_value:
+            max_value = num
+
+    return max_value
 
 
+nums = [10, 45, 23, 67, 80]
+result = find_max_value(nums)
+
+if result is None:
+    print("List is empty.")
+else:
+    print("Maximum value:", result)
+
+
+# In[16]:
+
+# LAB ASSIGMENT :- 02
+def count_frequency(elements):
+    freq = {}
+
+    for item in elements:
+        if item in freq:
+            freq[item] += 1
+        else:
+            freq[item] = 1
+
+    return freq
+
+
+data = ["apple", "banana", "apple", "orange", "banana", "apple", "apple", "banana"]
+result = count_frequency(data)
+
+print("Frequency of elements:")
+for key, value in result.items():
+    print(f"{key}: {value}")
+
+
+
+# LAB ASSIGMENT :- 03
 # Import libraries
 import pandas as pd
 import numpy as np
@@ -71,54 +113,10 @@ print(df.head())
 
 # In[6]:
 
-
-# Import libraries
-import numpy as np
-from sklearn.linear_model import LinearRegression
-import matplotlib.pyplot as plt
-
-# -------------------------------
-# Dataset (given in question)
-# -------------------------------
-X = np.array([30,40,50,60,70,80,90,100,110,120]).reshape(-1,1)
-y = np.array([10,12,15,18,20,25,28,30,35,40])
-
-# -------------------------------
-# Create model
-# -------------------------------
-model = LinearRegression()
-
-# Train model
-model.fit(X, y)
-
-# -------------------------------
-# Prediction
-# -------------------------------
-income = np.array([[85]])   # example input
-predicted_spend = model.predict(income)
-
-print("Predicted Spend for income 85k:", predicted_spend[0])
-
-# -------------------------------
-# Model Equation
-# -------------------------------
-print("Slope (m):", model.coef_[0])
-print("Intercept (b):", model.intercept_)
-
-# -------------------------------
-# Visualization
-# -------------------------------
-plt.scatter(X, y)               # actual data
-plt.plot(X, model.predict(X))   # regression line
-plt.xlabel("Annual Income (k$)")
-plt.ylabel("Annual Spend (k$)")
-plt.title("Simple Linear Regression")
-plt.show()
+# LAB ASSIGMENT :- 04
 
 
-# In[7]:
-
-
+# LAB ASSIGMENT :- 04
 # Import libraries
 import numpy as np
 import matplotlib.pyplot as plt
@@ -169,7 +167,7 @@ plt.show()
 
 # In[9]:
 
-
+# 05
 # Import libraries
 import numpy as np
 import matplotlib.pyplot as plt
@@ -233,55 +231,8 @@ plt.title("Customer Segments")
 plt.show()
 
 
-# In[14]:
 
 
-def find_max_value(numbers):
-    if not numbers:
-        return None
-
-    max_value = numbers[0]
-
-    for num in numbers[1:]:
-        if num > max_value:
-            max_value = num
-
-    return max_value
-
-
-nums = [10, 45, 23, 67, 80]
-result = find_max_value(nums)
-
-if result is None:
-    print("List is empty.")
-else:
-    print("Maximum value:", result)
-
-
-# In[16]:
-
-
-def count_frequency(elements):
-    freq = {}
-
-    for item in elements:
-        if item in freq:
-            freq[item] += 1
-        else:
-            freq[item] = 1
-
-    return freq
-
-
-data = ["apple", "banana", "apple", "orange", "banana", "apple", "apple", "banana"]
-result = count_frequency(data)
-
-print("Frequency of elements:")
-for key, value in result.items():
-    print(f"{key}: {value}")
-
-
-# In[ ]:
 
 
 
